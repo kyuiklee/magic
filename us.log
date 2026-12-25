@@ -1,0 +1,19 @@
+23:44:40 미국 실행 2026-12-25 23:44 KST
+23:45:40   나스닥 목록 nasdaq 재시도: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
+23:46:46   나스닥 목록 nasdaq 재시도: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
+23:47:51   나스닥 목록 nasdaq 재시도: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
+23:48:58   나스닥 목록 nyse 재시도: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
+23:50:03   나스닥 목록 nyse 재시도: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
+23:51:08   나스닥 목록 nyse 재시도: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
+23:51:13   미국 종목 목록: 지난번 목록 사용
+23:51:13 미국 재무 요청 2669건 (3일마다 새로), 최대 40.0분
+23:52:01   재무 500/2669 (48초, 실패 0)
+23:52:50   재무 1000/2669 (96초, 실패 0)
+23:53:39   재무 1500/2669 (145초, 실패 0)
+23:54:27   재무 2000/2669 (194초, 실패 0)
+23:55:16   재무 2500/2669 (242초, 실패 0)
+23:55:34 미국 재무 이번 2669건 (실패 0), 사용 가능 2436개 (260초)
+23:55:35 미국 시세: 이어받기 2351, 전체 받기 24
+23:55:37   전체 받기 성공 24/24 (2초)
+23:57:24   이어받기 성공 2351/2351 (109초)
+23:58:22 미국 저장: 2365종목 (FCF 2346), 63개월, 2.9MB (821초)
