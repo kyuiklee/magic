@@ -1,0 +1,22 @@
+01:02:26 미국 실행 2027-01-02 01:02 KST
+01:03:26   나스닥 목록 nasdaq 재시도: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
+01:04:31   나스닥 목록 nasdaq 재시도: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
+01:05:36   나스닥 목록 nasdaq 재시도: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
+01:06:41   나스닥 목록 nyse 재시도: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
+01:07:46   나스닥 목록 nyse 재시도: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
+01:08:52   나스닥 목록 nyse 재시도: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
+01:08:57   미국 종목 목록: 지난번 목록 사용
+01:08:57 미국 재무 요청 2669건 (3일마다 새로), 최대 40.0분
+01:09:45   재무 500/2669 (49초, 실패 0)
+01:10:35   재무 1000/2669 (98초, 실패 0)
+01:11:24   재무 1500/2669 (148초, 실패 0)
+01:12:14   재무 2000/2669 (197초, 실패 0)
+01:13:03   재무 2500/2669 (246초, 실패 0)
+01:13:21 미국 재무 이번 2669건 (실패 0), 사용 가능 2436개 (264초)
+01:13:21 미국 시세: 이어받기 2356, 전체 받기 19
+01:13:23 
+01:13:23 1 Failed download:
+01:13:23 ['ANT']: OperationalError('database is locked')
+01:13:24   전체 받기 성공 18/19 (2초)
+01:15:14   이어받기 성공 2356/2356 (113초)
+01:16:03 미국 저장: 2366종목 (FCF 2346), 62개월, 2.9MB (817초)
